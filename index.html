@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Grand Palace & Spa | Official Luxury Goa Resort</title>
+  <meta name="description" content="Welcome to Royal Grand Palace & Spa, Goa. Experience ultra-luxury oceanfront suites, award-winning Ayurvedic therapies, and Royal coastal fine dining along Grand Vagator.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo" id="header-logo">ROYAL<span>GRAND</span></a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="rooms.html" class="nav-link">Rooms & Suites</a></li>
+        <li><a href="amenities.html" class="nav-link">Amenities</a></li>
+        <li><a href="booking.html" class="nav-link">Reservations</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-outline-light" id="nav-book-btn">Book Your Stay</a>
+      </div>
+
+      <button class="menu-toggle" aria-label="Toggle Navigation">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION PANEL -->
+  <div class="mobile-nav-panel">
+    <ul class="mobile-nav-menu">
+      <li><a href="index.html" class="mobile-nav-link active">Home</a></li>
+      <li><a href="rooms.html" class="mobile-nav-link">Rooms & Suites</a></li>
+      <li><a href="amenities.html" class="mobile-nav-link">Amenities</a></li>
+      <li><a href="booking.html" class="mobile-nav-link">Reservations</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-cta">
+      <a href="booking.html" class="btn btn-primary">Book Your Stay</a>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="images/hotel_hero.png" alt="Royal Grand Resort Facade" class="hero-img">
+    </div>
+    <div class="container hero-content">
+      <span class="section-subtitle" style="color: var(--color-primary-light);">Welcome to Grandeur</span>
+      <h1>Experience The Pinnacle of Luxury</h1>
+      <p>A sanctuary of timeless style, unmatched hospitality, and absolute serenity nestled in an oceanfront paradise.</p>
+      <div class="hero-actions">
+        <a href="booking.html" class="btn btn-primary" id="hero-book-now">Reserve a Room</a>
+        <a href="rooms.html" class="btn btn-outline-light" id="hero-explore">Explore Stays</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK BOOKING BAR -->
+  <div class="container">
+    <div class="booking-quickbar">
+      <form action="booking.html" method="GET" class="quickbar-form" id="quickbar-form">
+        <div class="quickbar-field">
+          <label for="qb-checkin">Check-in</label>
+          <input type="date" id="qb-checkin" name="checkin" required>
+        </div>
+        <div class="quickbar-field">
+          <label for="qb-checkout">Check-out</label>
+          <input type="date" id="qb-checkout" name="checkout" required>
+        </div>
+        <div class="quickbar-field">
+          <label for="qb-room">Room Suite</label>
+          <select id="qb-room" name="room" required>
+            <option value="" disabled selected>Choose Room</option>
+            <option value="deluxe">Grand Deluxe Room</option>
+            <option value="executive">Executive Ocean Suite</option>
+            <option value="penthouse">Royal Penthouse Suite</option>
+          </select>
+        </div>
+        <div class="quickbar-field">
+          <label for="qb-guests">Guests</label>
+          <select id="qb-guests" name="guests" required>
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Check Stay</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- INTRO SECTION -->
+  <section class="section-padding-large">
+    <div class="container">
+      <div class="dual-section">
+        <div class="dual-content" style="padding-left: 0;">
+          <span class="section-subtitle">Our Philosophy</span>
+          <h2 class="section-title">An Oasis of Quiet Splendor</h2>
+          <div class="title-underline" style="margin-left: 0;"></div>
+          <p>Founded on a legacy of absolute refinement, Royal Grand Hotel & Spa offers an experience designed to enrich the soul. Every detail, from the hand-selected decor in our suites to the personalized service of our dedicated concierges, has been curated to inspire relaxation and pure luxury.</p>
+          <a href="amenities.html" class="btn btn-outline-gold">Discover Our Story</a>
+        </div>
+        <div class="dual-image">
+          <img src="images/room_deluxe.png" alt="Elegant Deluxe Room View">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED ROOMS SECTION -->
+  <section class="section-padding" style="background-color: #f7f4ee50;">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Exquisite Accommodations</span>
+        <h2 class="section-title">Rooms & Suites</h2>
+        <div class="title-underline"></div>
+        <p style="max-width: 600px; margin: 1.5rem auto 0;">Relax in suites detailed with custom marble, plush bedding, and high-end amenities that command spectacular ocean views.</p>
+      </div>
+
+      <div class="room-grid">
+        <!-- Deluxe Room -->
+        <div class="room-card" data-room-type="deluxe" data-price="18000">
+          <div class="room-card-img-wrap">
+            <span class="room-badge">Popular</span>
+            <img src="images/room_deluxe.png" alt="Grand Deluxe Room" class="room-card-img">
+          </div>
+          <div class="room-card-content">
+            <h3>Grand Deluxe Room</h3>
+            <div class="room-price-info">From <span>₹18,000</span> / Night</div>
+            <p>Our signature entry room boasts sophisticated modern styling, custom furnishings, and a plush king bed.</p>
+            <div class="room-features">
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0V12m7.5 0V12m-.75 4.5V12m-6 4.5V12M3 21h18M10.5 5.25h3" />
+                </svg>
+                45 m²
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                </svg>
+                2 Guests
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 0 1 7.424 0M5.106 11.856a9 9 0 0 1 13.788 0m-16.606-3.18a12.75 12.75 0 0 1 19.425 0M10.5 18.75a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" />
+                </svg>
+                Free Wi-Fi
+              </span>
+            </div>
+            <div class="room-card-footer">
+              <a href="rooms.html" class="link-arrow">
+                View Details
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="booking.html?room=deluxe" class="btn btn-outline-gold" style="padding: 0.6rem 1.2rem;">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Executive Suite -->
+        <div class="room-card" data-room-type="executive" data-price="32000">
+          <div class="room-card-img-wrap">
+            <span class="room-badge">Ocean View</span>
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Executive Ocean Suite" class="room-card-img">
+          </div>
+          <div class="room-card-content">
+            <h3>Executive Ocean Suite</h3>
+            <div class="room-price-info">From <span>₹32,000</span> / Night</div>
+            <p>Spacious, elegant lounge layout combined with high-ceiling design and full length glass window ocean vistas.</p>
+            <div class="room-features">
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0V12m7.5 0V12m-.75 4.5V12m-6 4.5V12M3 21h18M10.5 5.25h3" />
+                </svg>
+                80 m²
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                </svg>
+                3 Guests
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 0 1 7.424 0M5.106 11.856a9 9 0 0 1 13.788 0m-16.606-3.18a12.75 12.75 0 0 1 19.425 0M10.5 18.75a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" />
+                </svg>
+                Free Wi-Fi
+              </span>
+            </div>
+            <div class="room-card-footer">
+              <a href="rooms.html" class="link-arrow">
+                View Details
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="booking.html?room=executive" class="btn btn-outline-gold" style="padding: 0.6rem 1.2rem;">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Royal Penthouse -->
+        <div class="room-card" data-room-type="penthouse" data-price="75000">
+          <div class="room-card-img-wrap">
+            <span class="room-badge">Exclusive</span>
+            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="Royal Penthouse Suite" class="room-card-img">
+          </div>
+          <div class="room-card-content">
+            <h3>Royal Penthouse Suite</h3>
+            <div class="room-price-info">From <span>₹75,000</span> / Night</div>
+            <p>Our crown jewel. A multi-room layout with private outdoor jacuzzi deck, private chef kitchen and elite styling.</p>
+            <div class="room-features">
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0V12m7.5 0V12m-.75 4.5V12m-6 4.5V12M3 21h18M10.5 5.25h3" />
+                </svg>
+                185 m²
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                </svg>
+                4 Guests
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 0 1 7.424 0M5.106 11.856a9 9 0 0 1 13.788 0m-16.606-3.18a12.75 12.75 0 0 1 19.425 0M10.5 18.75a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" />
+                </svg>
+                Free Wi-Fi
+              </span>
+            </div>
+            <div class="room-card-footer">
+              <a href="rooms.html" class="link-arrow">
+                View Details
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="booking.html?room=penthouse" class="btn btn-outline-gold" style="padding: 0.6rem 1.2rem;">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DINING SECTION -->
+  <section class="section-padding-large">
+    <div class="container">
+      <div class="dual-section reverse">
+        <div class="dual-content" style="padding-right: 0;">
+          <span class="section-subtitle">Gastronomy</span>
+          <h2 class="section-title">The Golden Hearth</h2>
+          <div class="title-underline" style="margin-left: 0;"></div>
+          <p>Embark on an epicurean adventure at our award-winning signature restaurant. Crafted by culinary artists, our menu blends traditional Goan maritime catches and heritage Indian spices with global tandoor techniques, accompanied by panoramic Vagator coast sunsets.</p>
+          <a href="amenities.html" class="btn btn-outline-gold">Explore Dining</a>
+        </div>
+        <div class="dual-image">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" alt="Fine Dining Experience">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MINI AMENITIES GRID SECTION -->
+  <section class="section-padding" style="background-color: var(--color-dark); color: var(--color-text-light);">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: 3.5rem;">
+        <span class="section-subtitle" style="color: var(--color-primary-light);">Curated Offerings</span>
+        <h2 class="section-title" style="color: var(--color-text-light);">World-Class Amenities</h2>
+        <div class="title-underline" style="background-color: var(--color-primary-light);"></div>
+      </div>
+
+      <div class="amenities-grid">
+        <!-- SPA -->
+        <div class="amenity-card">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="L'Aura Spa Sanctuary">
+          <div class="amenity-card-content">
+            <h3>L'Aura Spa & Ayurveda</h3>
+            <p>Restore equilibrium with customized holistic Ayurvedic therapies, Shirodhara oils, and herbal steam baths.</p>
+            <a href="amenities.html" class="btn btn-outline-light" style="padding: 0.6rem 1.2rem; font-size: 0.75rem;">Explore Spa</a>
+          </div>
+        </div>
+
+        <!-- POOL -->
+        <div class="amenity-card">
+          <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=800&q=80" alt="Infinity Pool Deck">
+          <div class="amenity-card-content">
+            <h3>Infinity Pool</h3>
+            <p>Swim alongside the horizon on our heated panoramic water terrace with private luxury cabanas.</p>
+            <a href="amenities.html" class="btn btn-outline-light" style="padding: 0.6rem 1.2rem; font-size: 0.75rem;">Explore Pool</a>
+          </div>
+        </div>
+
+        <!-- FITNESS -->
+        <div class="amenity-card">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80" alt="Elite Wellness Studio">
+          <div class="amenity-card-content">
+            <h3>Fitness Studio</h3>
+            <p>Train with state-of-the-art cardiovascular apparatus and expert private fitness coaches.</p>
+            <a href="amenities.html" class="btn btn-outline-light" style="padding: 0.6rem 1.2rem; font-size: 0.75rem;">Explore Gym</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="testimonials-section">
+    <div class="container">
+      <span class="section-subtitle">Guest Memoirs</span>
+      <h2 class="section-title">The Royal Experience</h2>
+      <div class="title-underline"></div>
+      
+      <div class="testimonial-slider">
+        <!-- Slide 1 -->
+        <div class="testimonial-item active">
+          <blockquote class="testimonial-quote">"An unforgettable experience. The attention to detail, spectacular scenery, and outstanding hospitality at Royal Grand exceeded all expectations. We will return every year."</blockquote>
+          <div class="testimonial-author">Eleanor Vance &mdash; London, UK</div>
+        </div>
+        
+        <!-- Slide 2 -->
+        <div class="testimonial-item">
+          <blockquote class="testimonial-quote">"The Royal Penthouse Suite offers vistas that take your breath away. Having a private jacuzzi deck with butler service is truly the pinnacle of luxury stays."</blockquote>
+          <div class="testimonial-author">Richard Mercer &mdash; New York, USA</div>
+        </div>
+        
+        <!-- Slide 3 -->
+        <div class="testimonial-item">
+          <blockquote class="testimonial-quote">"L'Aura Spa was a sanctuary of peace. The personalized body therapy was sublime and the relaxation lounges were incredibly rejuvenating."</blockquote>
+          <div class="testimonial-author">Sophia Loren &mdash; Rome, Italy</div>
+        </div>
+
+        <!-- Slider Dots -->
+        <div class="testimonial-dots">
+          <span class="testimonial-dot active" data-index="0"></span>
+          <span class="testimonial-dot" data-index="1"></span>
+          <span class="testimonial-dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-top">
+      <div class="footer-col">
+        <div class="footer-logo">ROYAL<span>GRAND</span></div>
+        <p class="footer-desc">An award-winning luxury heritage beach resort in Goa offering unmatched comfort, Ayurvedic wellness, and personal concierges dedicated to crafting your perfect getaway.</p>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms & Suites</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="booking.html">Book Stay</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul class="footer-links">
+          <li style="color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-bottom: 1rem;">Grand Vagator Beach Road,<br>Vagator, Goa 403509, India</li>
+          <li><a href="tel:+918325550190">+91 (832) 555-0190</a></li>
+          <li><a href="mailto:reservations@royalgrandgoa.com">reservations@royalgrandgoa.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-subscribe">
+        <h3>Newsletter</h3>
+        <p>Subscribe to receive luxury getaway highlights and seasonal private offers.</p>
+        <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to our newsletter.'); this.reset();">
+          <input type="email" placeholder="Your Email Address" required aria-label="Email Address">
+          <button type="submit" class="subscribe-btn">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Royal Grand Hotel & Spa. All rights reserved.</div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

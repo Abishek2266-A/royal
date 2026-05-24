@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Stay | Royal Grand Palace & Spa</title>
+  <meta name="description" content="Secure your luxury stay at Royal Grand Palace & Spa, Goa. Choose check-in dates, select rooms or suites, add Ayurvedic sessions, and confirm your booking reservation online.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo" id="header-logo">ROYAL<span>GRAND</span></a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="rooms.html" class="nav-link">Rooms & Suites</a></li>
+        <li><a href="amenities.html" class="nav-link">Amenities</a></li>
+        <li><a href="booking.html" class="nav-link active">Reservations</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-outline-light" id="nav-book-btn">Book Your Stay</a>
+      </div>
+
+      <button class="menu-toggle" aria-label="Toggle Navigation">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION PANEL -->
+  <div class="mobile-nav-panel">
+    <ul class="mobile-nav-menu">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="rooms.html" class="mobile-nav-link">Rooms & Suites</a></li>
+      <li><a href="amenities.html" class="mobile-nav-link">Amenities</a></li>
+      <li><a href="booking.html" class="mobile-nav-link active">Reservations</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-cta">
+      <a href="booking.html" class="btn btn-primary">Book Your Stay</a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1600&q=80');">
+    <div class="page-hero-content">
+      <h1>Book Your Stay</h1>
+      <div class="breadcrumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; <span>Reservations</span></div>
+    </div>
+  </section>
+
+  <!-- BOOKING SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="booking-wrapper">
+        
+        <!-- Form Column -->
+        <div class="booking-form-card">
+          <h2>Reservation Details</h2>
+          <form id="hotel-booking-form">
+            
+            <!-- Contact Details -->
+            <div class="form-group">
+              <label for="fullname">Full Name *</label>
+              <input type="text" id="fullname" name="fullname" placeholder="Enter your first and last name" required>
+            </div>
+            
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210">
+              </div>
+            </div>
+
+            <!-- Stay Info -->
+            <div class="form-grid-2" style="border-top: 1px solid var(--color-border); padding-top: 1.5rem; margin-top: 1.5rem;">
+              <div class="form-group">
+                <label for="checkin">Check-in Date *</label>
+                <input type="date" id="checkin" name="checkin" required>
+              </div>
+              <div class="form-group">
+                <label for="checkout">Check-out Date *</label>
+                <input type="date" id="checkout" name="checkout" required>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="room-type">Room or Suite *</label>
+                <select id="room-type" name="room" required>
+                  <option value="" disabled selected>Select accommodations</option>
+                  <option value="deluxe">Grand Deluxe Room (₹18,000 / night)</option>
+                  <option value="executive">Executive Ocean Suite (₹32,000 / night)</option>
+                  <option value="penthouse">Royal Penthouse Suite (₹75,000 / night)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="guests">Guests *</label>
+                <select id="guests" name="guests" required>
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Add-ons / Extras -->
+            <div class="checkbox-group">
+              <h3>Enhance Your Stay (Luxury Packages)</h3>
+              
+              <label class="checkbox-item">
+                <input type="checkbox" value="spa" class="extra-checkbox">
+                <span>L'Aura Spa & Ayurvedic Session (Shirodhara / Abhyanga)</span>
+                <span class="checkbox-label-price">+₹8,500</span>
+              </label>
+ 
+              <label class="checkbox-item">
+                <input type="checkbox" value="dining" class="extra-checkbox">
+                <span>The Golden Hearth Coastal Dinner Buffet (Per Person)</span>
+                <span class="checkbox-label-price">+₹4,500</span>
+              </label>
+ 
+              <label class="checkbox-item">
+                <input type="checkbox" value="transfer" class="extra-checkbox">
+                <span>Goa Airport Luxury Chauffeur Transfer (One Way)</span>
+                <span class="checkbox-label-price">+₹3,000</span>
+              </label>
+            </div>
+
+            <!-- Special Requests -->
+            <div class="form-group" style="border-top: 1px solid var(--color-border); padding-top: 1.5rem;">
+              <label for="comments">Special Requests / Dietary Notes</label>
+              <textarea id="comments" name="comments" placeholder="Please let us know of any high-tier requirements, room preferences, or allergies..."></textarea>
+            </div>
+
+            <!-- Invisible Submit just to handle validation -->
+            <button type="submit" id="form-submit-hidden" style="display: none;"></button>
+          </form>
+        </div>
+
+        <!-- Summary Column -->
+        <div class="summary-card">
+          <h3>Your Booking Summary</h3>
+          
+          <div class="summary-row">
+            <span style="font-weight: 600;">Accommodations</span>
+            <span id="sum-room-type">Select a Room</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Duration of Stay</span>
+            <span id="sum-nights" style="font-weight: 600;">0 Nights</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Base Nightly Rate</span>
+            <span id="sum-rate">₹0/night</span>
+          </div>
+
+          <div class="summary-row" style="border-bottom: 1px solid rgba(197, 168, 128, 0.2); padding-bottom: 1rem;">
+            <span>Room Cost Subtotal</span>
+            <span id="sum-room-total" style="font-weight: 600;">₹0</span>
+          </div>
+
+          <!-- Selected Extras List -->
+          <ul id="sum-extras-list" style="list-style: none; margin: 1rem 0;">
+            <!-- Appended dynamically -->
+          </ul>
+
+          <div class="summary-row total">
+            <span>Estimated Total</span>
+            <span id="sum-total">₹0</span>
+          </div>
+
+          <button type="button" class="btn btn-primary" onclick="document.getElementById('form-submit-hidden').click();">Confirm Stay</button>
+          <p style="font-size: 0.75rem; text-align: center; color: var(--color-text-muted); margin-top: 1rem; line-height: 1.4;">No immediate deposit required. Cancel free of charge up to 48 hours prior to arrival date.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIRMATION OVERLAY MODAL -->
+  <div class="modal-overlay" id="booking-modal-overlay">
+    <div class="modal-card">
+      <div class="modal-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+        </svg>
+      </div>
+      <h2>Booking Confirmed!</h2>
+      <p>Thank you, <span id="modal-client-name" style="font-weight: 600;">Guest</span>. Your reservation receipt has been sent to your email. We look forward to welcoming you.</p>
+      
+      <div style="background-color: var(--color-primary-light); padding: 1.5rem; border-radius: var(--border-radius); text-align: left; margin-bottom: 2.5rem; font-size: 0.9rem; border: 1px dashed var(--color-primary);">
+        <div style="margin-bottom: 0.5rem;"><strong>Stay Dates:</strong> <span id="modal-dates">N/A</span></div>
+        <div style="margin-bottom: 0.5rem;"><strong>Room Selection:</strong> <span id="modal-room-type">N/A</span></div>
+        <div><strong>Grand Total:</strong> <span id="modal-total" style="font-weight: 600; color: var(--color-primary-dark);">N/A</span></div>
+      </div>
+
+      <button type="button" class="btn btn-dark" id="modal-close-btn" style="padding: 0.8rem 2.5rem;">Return to Homepage</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-top">
+      <div class="footer-col">
+        <div class="footer-logo">ROYAL<span>GRAND</span></div>
+        <p class="footer-desc">An award-winning luxury heritage beach resort in Goa offering unmatched comfort, Ayurvedic wellness, and personal concierges dedicated to crafting your perfect getaway.</p>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms & Suites</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="booking.html">Book Stay</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul class="footer-links">
+          <li style="color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-bottom: 1rem;">Grand Vagator Beach Road,<br>Vagator, Goa 403509, India</li>
+          <li><a href="tel:+918325550190">+91 (832) 555-0190</a></li>
+          <li><a href="mailto:reservations@royalgrandgoa.com">reservations@royalgrandgoa.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-subscribe">
+        <h3>Newsletter</h3>
+        <p>Subscribe to receive luxury getaway highlights and seasonal private offers.</p>
+        <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to our newsletter.'); this.reset();">
+          <input type="email" placeholder="Your Email Address" required aria-label="Email Address">
+          <button type="submit" class="subscribe-btn">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Royal Grand Hotel & Spa. All rights reserved.</div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

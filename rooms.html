@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms & Suites | Royal Grand Palace & Spa</title>
+  <meta name="description" content="Explore our ultra-luxury rooms and ocean suites in Goa. Book your stays at Royal Grand Palace & Spa and enjoy personal concierges, Ayurvedic baths, and elite comfort.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo" id="header-logo">ROYAL<span>GRAND</span></a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="rooms.html" class="nav-link active">Rooms & Suites</a></li>
+        <li><a href="amenities.html" class="nav-link">Amenities</a></li>
+        <li><a href="booking.html" class="nav-link">Reservations</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="booking.html" class="btn btn-outline-light" id="nav-book-btn">Book Your Stay</a>
+      </div>
+
+      <button class="menu-toggle" aria-label="Toggle Navigation">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION PANEL -->
+  <div class="mobile-nav-panel">
+    <ul class="mobile-nav-menu">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="rooms.html" class="mobile-nav-link active">Rooms & Suites</a></li>
+      <li><a href="amenities.html" class="mobile-nav-link">Amenities</a></li>
+      <li><a href="booking.html" class="mobile-nav-link">Reservations</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-cta">
+      <a href="booking.html" class="btn btn-primary">Book Your Stay</a>
+    </div>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=80');">
+    <div class="page-hero-content">
+      <h1>Rooms & Suites</h1>
+      <div class="breadcrumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; <span>Rooms & Suites</span></div>
+    </div>
+  </section>
+
+  <!-- ROOMS GRID & FILTERS SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      
+      <!-- Filters and Sorting Row -->
+      <div class="filters-container">
+        <div class="filter-tabs">
+          <a href="#" class="filter-tab active" data-filter="all">All Stays</a>
+          <a href="#" class="filter-tab" data-filter="deluxe">Deluxe Stays</a>
+          <a href="#" class="filter-tab" data-filter="executive">Suites</a>
+          <a href="#" class="filter-tab" data-filter="penthouse">Penthouses</a>
+        </div>
+        
+        <div class="filter-sort">
+          <label for="sort-rooms">Sort By</label>
+          <select id="sort-rooms">
+            <option value="default">Default Order</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Room Cards List -->
+      <div class="room-grid">
+        
+        <!-- Room 1 (Grand Deluxe Room) -->
+        <div class="room-card" data-room-type="deluxe" data-price="18000" data-index="1">
+          <div class="room-card-img-wrap">
+            <span class="room-badge">Popular</span>
+            <img src="images/room_deluxe.png" alt="Grand Deluxe Room" class="room-card-img">
+          </div>
+          <div class="room-card-content">
+            <h3>Grand Deluxe Room</h3>
+            <div class="room-price-info">From <span>₹18,000</span> / Night</div>
+            <p>Our entry room boasts custom gold trims, modern upholstery, and a plush king bed. A peaceful retreat overlooking manicured gardens.</p>
+            <div class="room-features">
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0V12m7.5 0V12m-.75 4.5V12m-6 4.5V12M3 21h18M10.5 5.25h3" />
+                </svg>
+                45 m²
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                </svg>
+                2 Guests
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 0 1 7.424 0M5.106 11.856a9 9 0 0 1 13.788 0m-16.606-3.18a12.75 12.75 0 0 1 19.425 0M10.5 18.75a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" />
+                </svg>
+                Free Wi-Fi
+              </span>
+            </div>
+            <div class="room-card-footer">
+              <a href="booking.html?room=deluxe" class="btn btn-primary" style="width: 100%;">Book Stays Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 2 (Deluxe Twin Room) -->
+        <div class="room-card" data-room-type="deluxe" data-price="20000" data-index="2">
+          <div class="room-card-img-wrap">
+            <span class="room-badge">Garden View</span>
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" alt="Deluxe Twin Room" class="room-card-img">
+          </div>
+          <div class="room-card-content">
+            <h3>Deluxe Twin Room</h3>
+            <div class="room-price-info">From <span>₹20,000</span> / Night</div>
+            <p>Ideal for families or friends. Features two comfortable queen size beds, custom premium vanity bath, and garden patio view.</p>
+            <div class="room-features">
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0V12m7.5 0V12m-.75 4.5V12m-6 4.5V12M3 21h18M10.5 5.25h3" />
+                </svg>
+                48 m²
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                </svg>
+                2 Guests
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 0 1 7.424 0M5.106 11.856a9 9 0 0 1 13.788 0m-16.606-3.18a12.75 12.75 0 0 1 19.425 0M10.5 18.75a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" />
+                </svg>
+                Free Wi-Fi
+              </span>
+            </div>
+            <div class="room-card-footer">
+              <a href="booking.html?room=deluxe" class="btn btn-primary" style="width: 100%;">Book Stays Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 3 (Executive Ocean Suite) -->
+        <div class="room-card" data-room-type="executive" data-price="32000" data-index="3">
+          <div class="room-card-img-wrap">
+            <span class="room-badge">Ocean View</span>
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Executive Ocean Suite" class="room-card-img">
+          </div>
+          <div class="room-card-content">
+            <h3>Executive Ocean Suite</h3>
+            <div class="room-price-info">From <span>₹32,000</span> / Night</div>
+            <p>Spacious, separate open lounge combined with glass panel windows showing uninterrupted panoramic ocean views and private balcony.</p>
+            <div class="room-features">
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0V12m7.5 0V12m-.75 4.5V12m-6 4.5V12M3 21h18M10.5 5.25h3" />
+                </svg>
+                80 m²
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                </svg>
+                3 Guests
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 0 1 7.424 0M5.106 11.856a9 9 0 0 1 13.788 0m-16.606-3.18a12.75 12.75 0 0 1 19.425 0M10.5 18.75a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" />
+                </svg>
+                Free Wi-Fi
+              </span>
+            </div>
+            <div class="room-card-footer">
+              <a href="booking.html?room=executive" class="btn btn-primary" style="width: 100%;">Book Stays Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 4 (Presidential Grand Suite) -->
+        <div class="room-card" data-room-type="executive" data-price="48000" data-index="4">
+          <div class="room-card-img-wrap">
+            <span class="room-badge">Premium</span>
+            <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=80" alt="Presidential Grand Suite" class="room-card-img">
+          </div>
+          <div class="room-card-content">
+            <h3>Presidential Grand Suite</h3>
+            <div class="room-price-info">From <span>₹48,000</span> / Night</div>
+            <p>Includes marble dining halls, a fully loaded private lounge bar, dedicated executive workspace, and private master bedroom.</p>
+            <div class="room-features">
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0V12m7.5 0V12m-.75 4.5V12m-6 4.5V12M3 21h18M10.5 5.25h3" />
+                </svg>
+                120 m²
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                </svg>
+                4 Guests
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 0 1 7.424 0M5.106 11.856a9 9 0 0 1 13.788 0m-16.606-3.18a12.75 12.75 0 0 1 19.425 0M10.5 18.75a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" />
+                </svg>
+                Free Wi-Fi
+              </span>
+            </div>
+            <div class="room-card-footer">
+              <a href="booking.html?room=executive" class="btn btn-primary" style="width: 100%;">Book Stays Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 5 (Royal Penthouse Suite) -->
+        <div class="room-card" data-room-type="penthouse" data-price="75000" data-index="5">
+          <div class="room-card-img-wrap">
+            <span class="room-badge">Exclusive</span>
+            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="Royal Penthouse Suite" class="room-card-img">
+          </div>
+          <div class="room-card-content">
+            <h3>Royal Penthouse Suite</h3>
+            <div class="room-price-info">From <span>₹75,000</span> / Night</div>
+            <p>Our crown jewel. A duplex top-floor layout featuring private outdoor jacuzzi deck, butler chambers, and 24/7 personal dining chef.</p>
+            <div class="room-features">
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0V12m7.5 0V12m-.75 4.5V12m-6 4.5V12M3 21h18M10.5 5.25h3" />
+                </svg>
+                185 m²
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                </svg>
+                4 Guests
+              </span>
+              <span class="room-feature">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.288 15.038a5.25 5.25 0 0 1 7.424 0M5.106 11.856a9 9 0 0 1 13.788 0m-16.606-3.18a12.75 12.75 0 0 1 19.425 0M10.5 18.75a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0Z" />
+                </svg>
+                Free Wi-Fi
+              </span>
+            </div>
+            <div class="room-card-footer">
+              <a href="booking.html?room=penthouse" class="btn btn-primary" style="width: 100%;">Book Stays Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-top">
+      <div class="footer-col">
+        <div class="footer-logo">ROYAL<span>GRAND</span></div>
+        <p class="footer-desc">An award-winning luxury heritage beach resort in Goa offering unmatched comfort, Ayurvedic wellness, and personal concierges dedicated to crafting your perfect getaway.</p>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Rooms & Suites</a></li>
+          <li><a href="amenities.html">Amenities</a></li>
+          <li><a href="booking.html">Book Stay</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul class="footer-links">
+          <li style="color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-bottom: 1rem;">Grand Vagator Beach Road,<br>Vagator, Goa 403509, India</li>
+          <li><a href="tel:+918325550190">+91 (832) 555-0190</a></li>
+          <li><a href="mailto:reservations@royalgrandgoa.com">reservations@royalgrandgoa.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-subscribe">
+        <h3>Newsletter</h3>
+        <p>Subscribe to receive luxury getaway highlights and seasonal private offers.</p>
+        <form class="subscribe-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to our newsletter.'); this.reset();">
+          <input type="email" placeholder="Your Email Address" required aria-label="Email Address">
+          <button type="submit" class="subscribe-btn">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Royal Grand Hotel & Spa. All rights reserved.</div>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
